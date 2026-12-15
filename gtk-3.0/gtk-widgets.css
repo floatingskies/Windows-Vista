@@ -181,7 +181,7 @@ GtkGrid:insensitive {
  * assistant *
  *************/
 GtkAssistant .sidebar .highlight {
-    font: bold;
+    font-weight: bold;
 }
 
 GtkAssistant .sidebar {
@@ -199,9 +199,9 @@ GtkAssistant .sidebar {
  **********/
 .button {
     padding: 5px 6px;
-    background-image: linear-gradient(to bottom, shade (#ebebeb, 1.00) 50%,
-                                     shade (#dddddd, 1.00) 51%,
-                                     shade (#cfcfcf, 1.05));
+    background-image: linear-gradient(to bottom, shade(#ebebeb, 1.00) 50%,
+                                     shade(#dddddd, 1.00) 51%,
+                                     shade(#cfcfcf, 1.05));
     color: @theme_fg_color;
     border: 1px solid #7e7e7e;
     border-radius: 3px;
@@ -210,19 +210,19 @@ GtkAssistant .sidebar {
 
 .button:hover {
     border-color: #4f8bb8;
-    background-image: linear gradient,to bottom,
-                                     shade (#eaf6fd, 1.05),
-                                     shade (#d9f0fc, 1.00) 50%,
-                                     shade (#bee6fd, 1.00) 51%,
-                                     shade (#a7d9f5, 1.05));
+    background-image: linear-gradient(to bottom,
+                                     shade(#eaf6fd, 1.05),
+                                     shade(#d9f0fc, 1.00) 50%,
+                                     shade(#bee6fd, 1.00) 51%,
+                                     shade(#a7d9f5, 1.05));
 }
 
 .button:active,
 .button:focus:checked {
     border-color: #4c4c4c;
-    background-image: linear-fradient, to bottom,
-                      shade (#efefef, 1.0),
-                      shade (#efefef, 1.0));
+    background-image: linear-gradient(to bottom,
+                      shade(#efefef, 1.0),
+                      shade(#efefef, 1.0));
     box-shadow: inset 0 0 0 1px alpha(#6cb9e0, 0.7),
                 inset 0 0 3px 2px alpha(black, 0.35);
 }
@@ -240,9 +240,9 @@ GtkAssistant .sidebar {
 
 .button:insensitive,
 .button:active *:insensitive {
-    background-image: linear gradient, to bottom,
-                      shade (#efefef, 1.0),
-                      shade (#efefef, 1.0));
+    background-image: linear-gradient(to bottom,
+                      shade(#efefef, 1.0),
+                      shade(#efefef, 1.0));
 }
 
 /* default button 
@@ -1292,7 +1292,7 @@ GtkModelButton.button:selected {
 }
 
 .notebook tab {
-    color: shade (@bg_color, 0.48);
+    color: shade(@bg_color, 0.48);
 }
 
 .notebook tab.top:active {
@@ -1682,8 +1682,8 @@ GtkLevelBar.vertical {
 
 .scrollbar.trough {
 	border-image: linear-gradient(to bottom,
-                                     shade (@bg_color, 0.74),
-                                     shade (@bg_color, 0.74));
+                                     shade(@bg_color, 0.74),
+                                     shade(@bg_color, 0.74));
 }
 
 .scrollbar.trough.vertical {
@@ -1766,7 +1766,7 @@ background-image:  url("assets/sh2.png"),
 
 /* overlay scrollbar */
 OsThumb {
-    color: shade (@fg_color, 1.6);
+    color: shade(@fg_color, 1.6);
 }
 
 OsThumb:selected,
@@ -1776,12 +1776,12 @@ GtkScrollbar:selected {
 
 OsThumb:active,
 GtkScrollbar:active {
-    background-color: shade (@bg_color, 0.6);
+    background-color: shade(@bg_color, 0.6);
 }
 
 OsThumb:insensitive,
 GtkScrollbar:insensitive {
-    background-color: shade (@bg_color, 0.85);
+    background-color: shade(@bg_color, 0.85);
 }
 
 /*************
@@ -2161,13 +2161,13 @@ GtkStatusbar .frame {
 GtkSwitch {
     padding: 0;
     border-radius: 0px;
-    font: bold condensed;
+    font-weight: bold;
 }
 
 GtkSwitch.slider {
-    background-image: linear-gradient(to bottom, shade (#ebebeb, 1.00) 50%,
-                                     shade (#dddddd, 1.00) 51%,
-                                     shade (#cfcfcf, 1.05));
+    background-image: linear-gradient(to bottom, shade(#ebebeb, 1.00) 50%,
+                                     shade(#dddddd, 1.00) 51%,
+                                     shade(#cfcfcf, 1.05));
     border: 1px solid #7e7e7e;
     border-radius: 3px;
     box-shadow: inset 0 0 0 1px white;
@@ -2333,12 +2333,12 @@ GtkColorButton.button {
 }
 
 .header-bar .title {
-    font: bold;
+    font-weight: bold;
     padding: 0 12px;
 }
 
 .header-bar .subtitle {
-    font: smaller;
+    font-size: smaller;
     padding: 0 12px;
 }
 
@@ -2348,19 +2348,19 @@ GtkColorButton.button {
 
 .header-bar .button:hover {
     border-color: #4f8bb8;
-    background-image: linear gradient,to bottom,
-                                     shade (#eaf6fd, 1.05),
-                                     shade (#d9f0fc, 1.00) 50%,
-                                     shade (#bee6fd, 1.00) 51%,
-                                     shade (#a7d9f5, 1.05));
+    background-image: linear-gradient(to bottom,
+                                     shade(#eaf6fd, 1.05),
+                                     shade(#d9f0fc, 1.00) 50%,
+                                     shade(#bee6fd, 1.00) 51%,
+                                     shade(#a7d9f5, 1.05));
 }
 
 .header-bar .button:active,
 .header-bar .button:checked {
     border-color: #4c4c4c;
-    background-image: linear-fradient, to bottom,
-                      shade (#efefef, 1.0),
-                      shade (#efefef, 1.0));
+    background-image: linear-gradient(to bottom,
+                      shade(#efefef, 1.0),
+                      shade(#efefef, 1.0));
     box-shadow: inset 0 0 0 1px alpha(#6cb9e0, 0.7),
                 inset 0 0 3px 2px alpha(black, 0.35);
 }
@@ -3267,12 +3267,12 @@ GtkViewport.frame {
 }
 
 .action-bar .title {
-    font: bold;
+    font-weight: bold;
     padding: 0 12px;
 }
 
 .action-bar .subtitle {
-    font: smaller;
+    font-size: smaller;
     padding: 0 12px;
 }
 
@@ -3795,7 +3795,7 @@ GtkBubbleWindow .toolbar {
 .titlebar {
     padding: 2px 6px;
     background-color: #bbd1e8;
-    border-color: shade (@dark_bg_color, 1.5);
+    border-color: shade(@dark_bg_color, 1.5);
     border-style: solid;
     background-image: url('assets/titlebar.png');
     background-size: 100% 100%;
@@ -3803,7 +3803,7 @@ GtkBubbleWindow .toolbar {
     border-radius: 7px 7px 0 0;
 
     color: @dark_fg_color;
-    text-shadow: 0 -1px shade (@dark_bg_color, 0.7);
+    text-shadow: 0 -1px shade(@dark_bg_color, 0.7);
 
     box-shadow: inset 0 1px alpha(@dark_bg_color, 0.3);
 }
@@ -3833,7 +3833,7 @@ GtkBubbleWindow .toolbar {
 }
 
 .titlebar .title {
-    font: bold;
+    font-weight: bold;
 }
 
 .titlebar .titlebutton {

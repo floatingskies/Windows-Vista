@@ -639,7 +639,7 @@ BirdieWidgetsTweetList * {
     background-color: @panel_bg_color;
     background-image: none;
     color: @panel_fg_color;
-    font: bold;
+    font-weight: bold;
 }
 
 .panel .menubar .menuitem {
